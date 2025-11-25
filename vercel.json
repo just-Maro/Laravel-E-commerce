@@ -1,0 +1,4 @@
+{
+  "buildCommand": "composer install --no-dev --prefer-dist && npm install && npm run build",
+  "outputDirectory": "public"
+}
